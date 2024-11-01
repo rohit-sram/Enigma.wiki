@@ -1,4 +1,4 @@
-### Pull Requests
+## Pull Requests
 
 Please refer to the following set of guidelines. 
 
