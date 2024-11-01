@@ -1,8 +1,8 @@
-# Contributing to the project
+# Contributing
 
-While contributing to this project, please refer to the following set of guidelines. 
+Please refer to the following set of guidelines. 
 
-## Pull Requests
+# Pull Requests
 
 * Link all the pull requests to GitHub issues unless it isn't possible to do so.
  
