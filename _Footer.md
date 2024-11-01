@@ -9,7 +9,8 @@
 First, clone the repository and cd into the folder:
 
 ```
-$ git clone https://github.com/rohit-sram/Enigma.git
+$ git clone https://github.com/rohit-sram/Enigma.git 
+
 ```
 
 Alternatively, clone repo using SSH keys,
