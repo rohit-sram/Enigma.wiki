@@ -36,4 +36,4 @@ $ python bot.py
 You can now use the discord bot to give music recommendations! Use `]help` to see all functionalities of bot.
 
 
-#### Note: Make sure the bot has the role `bot` and the user has the role `DJ` 
+#### Note: Make sure the bot has the role `bot` and the user has the role `DJ`
